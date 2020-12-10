@@ -92,3 +92,5 @@ Hash is signature rule used either to validate your requests to payment platform
 
 - `md5(strtoupper(strrev(email).CLIENT_PASS.strrev(substr(card_number,0,6).substr(card_number,-4))))`
 - `md5(strtoupper(strrev(email).CLIENT_PASS.trans_id.strrev(substr(card_number,0,6).substr(card_number,-4))))`
+
+[Go to Errors](https://github.com/akurateco/akurateco-android-sdk/wiki/Errors)
