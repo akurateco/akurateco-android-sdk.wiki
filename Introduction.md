@@ -1,8 +1,6 @@
 This page describes the integration process steps and general API information.
 
-## 1. Integration process
-
-### Merchant registration
+## 1. Merchant registration
 
 Before you get an account to access Payment Platform, you must provide the following data to the Payment Platform administrator.  
 
@@ -26,7 +24,7 @@ You should get the following information from the administrator to begin working
 
 What to do with this information? Follow the [setup guide](https://github.com/akurateco/akurateco-android-sdk/wiki/Setup).
 
-### 2. Brief description of the interaction with Payment Platform 
+## 2. Brief description of the interaction with Payment Platform 
 
 1. For the transaction, you must send the server to server HTTPS POST request with fields listed below to Payment Platform URL (PAYMENT_URL). In response Payment Platform will return the JSON (http://json.org/) encoded string. 
  
@@ -34,7 +32,7 @@ What to do with this information? Follow the [setup guide](https://github.com/ak
  
 3. In the case of 3D-Secure after verification on the side of the 3D-Secure server, the owner of a credit card will come back to your site using the link you specify in the sale request, and Payment Platform will return the result of transaction processing to the Notification URL action. 
  
-### 3. List of possible actions in Payment Platform
+## 3. List of possible actions in Payment Platform
 
 When you make request to Payment Platform, you need to specify action, that needs to be done. Possible actions are: 
 
@@ -47,7 +45,7 @@ When you make request to Payment Platform, you need to specify action, that need
 | GET_TRANS_DETAILS | Gets details of the order from Payment platform |
 | RECURRING_SALE | Creates SALE or AUTH transaction using previously used cardholder data |
  
-### 4. List of possible transaction results and statuses
+## 4. List of possible transaction results and statuses
 
 Result – value that system returns on request. Possible results are: 
 
