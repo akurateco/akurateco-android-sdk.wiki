@@ -1,7 +1,5 @@
 Welcome to the Akurateco Android SKD Wiki.
 
-TODO: add media 
-
 The Wiki consists of sections:
 
 - [Introduction]()
