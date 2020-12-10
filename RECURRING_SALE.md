@@ -59,11 +59,13 @@ fun execute(
 
 Response from Payment Platform is the same as by SALE command, except for the value of the difference parameter "action=RECURRING_SALE".
 
-3. The AkuratecoSaleCallback results:
+3. The `AkuratecoSaleCallback` results:
 
-- AkuratecoSaleResult.Success - success result.
-- AkuratecoSaleResult.Decline - result with the decline reason.
-- AkuratecoSaleResult.Recurring - result with the recurring parameters.
-- AkuratecoSaleResult.Secure3D - result with the redirect parameters.
+| Result | Description |
+|-|-|
+| `AkuratecoSaleResult.Success` | success result. |
+| `AkuratecoSaleResult.Decline` | result with the decline reason. |
+| `AkuratecoSaleResult.Recurring` | result with the recurring parameters. |
+| `AkuratecoSaleResult.Secure3D` | result with the redirect parameters. |
 
 #### [Go to SALE](https://github.com/akurateco/akurateco-android-sdk/wiki/SALE)
