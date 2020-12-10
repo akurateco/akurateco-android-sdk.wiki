@@ -54,9 +54,11 @@ fun execute(
 )
 ```
  
-3. The AkuratecoCaptureCallback results:
+3. The `AkuratecoCaptureCallback` results:
 
-- AkuratecoCaptureResult.Success - success result.
-- AkuratecoCaptureResult.Decline - result with the decline reason.
+| Result | Description |
+|-|-|
+| `AkuratecoCaptureResult.Success` | success result. |
+| `AkuratecoCaptureResult.Decline` | result with the decline reason. |
 
 #### [Go to CREDITVOID](https://github.com/akurateco/akurateco-android-sdk/wiki/CREDITVOID)
