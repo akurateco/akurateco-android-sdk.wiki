@@ -47,8 +47,10 @@ fun execute(
 )
 ```
  
-3. The AkuratecoGetTransactionDetailsCallback results:
+3. The `AkuratecoGetTransactionDetailsCallback` results:
 
-- AkuratecoGetTransactionDetailsResult.Success - success result.
+| Result | Description |
+|-|-|
+| `AkuratecoGetTransactionDetailsResult.Success` | success result. |
 
 #### [Go to RECURRING_SALE](https://github.com/akurateco/akurateco-android-sdk/wiki/RECURRING_SALE)
