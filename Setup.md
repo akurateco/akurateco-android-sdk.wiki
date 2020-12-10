@@ -69,4 +69,6 @@ override fun onCreate() {
 
 2. In case the SDK is not initialized the `AkuratecoSdkIsNotInitializedException` will be thrown.
 
+3. To use the testing environment, please use [test cards](https://github.com/akurateco/akurateco-android-sdk/wiki/Testing).
+
 #### [Go to Adapters](https://github.com/akurateco/akurateco-android-sdk/wiki/Adapters)
