@@ -3,4 +3,5 @@
       <img src="/media/header.jpg" alt="Akurateco"/>
   </a>
 </p>
+
 The Akurateco Android SDK - https://akurateco.com
