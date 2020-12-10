@@ -45,11 +45,13 @@ fun execute(
 
 If your account supports 3D-Secure, transaction result will be sent to your Notification URL. 
  
-2. The AkuratecoSaleCallback results:
+2. The `AkuratecoSaleCallback` results:
 
-- AkuratecoSaleResult.Success - success result.
-- AkuratecoSaleResult.Decline - result with the decline reason.
-- AkuratecoSaleResult.Recurring - result with the recurring parameters.
-- AkuratecoSaleResult.Secure3D - result with the redirect parameters.
+| Result | Description |
+|-|-|
+| `AkuratecoSaleResult.Success` | success result. |
+| `AkuratecoSaleResult.Decline` | result with the decline reason. |
+| `AkuratecoSaleResult.Recurring` | result with the recurring parameters. |
+| `AkuratecoSaleResult.Secure3D` | result with the redirect parameters. |
 
 #### [Go to CAPTURE](https://github.com/akurateco/akurateco-android-sdk/wiki/CAPTURE)
