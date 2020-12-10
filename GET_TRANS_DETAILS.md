@@ -1,0 +1,1 @@
+This page describes the Akurateco Android SDK GET_TRANS_DETAILS Adapter.
