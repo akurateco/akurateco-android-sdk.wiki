@@ -2,7 +2,9 @@ This page describes the Akurateco Android SDK CAPTURE Adapter.
 
 ## Overview
 
-CAPTURE request is used to submit previously authorized transaction (created by SALE request with parameter auth = Y). Hold funds will be transferred to Merchants account. 
+CAPTURE request is used to submit previously authorized transaction (created by SALE request with parameter auth = Y).
+
+Hold funds will be transferred to Merchants account. 
 
 ![](/media/capture.gif)
 
