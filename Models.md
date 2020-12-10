@@ -39,6 +39,8 @@ The payment error data model. [Read more about errors](https://github.com/akurat
 
 Before the request, a card will be automatically validated and formatted.
 
+To use the testing environment, please use [test cards](https://github.com/akurateco/akurateco-android-sdk/wiki/Testing).
+
 ### 2. `AkuratecoRecurringOptions`
 
 | Field | Description |
