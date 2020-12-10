@@ -10,25 +10,24 @@ RECURRING_SALE request has same logic as SALE request, the only difference is th
 
 ## RECURRING_SALE
 
-1. The SALE Adapter operation method:
+1. The RECURRING_SALE Adapter operation method based on the cardholder data:
 
 ```kotlin
 /**
- * @param termUrl3ds URL to which Customer should be returned after 3D-Secure. String up to 1024 characters.
- * @param auth indicates that transaction must be only authenticated, but not captured (AUTH or SALE).
+ * @param payerEmail customer’s email. String up to 256 characters.
+ * @param cardNumber the credit card number.
+ * @param auth indicates that transaction must be only authenticated, but not captured.
  * @param callback the [AkuratecoSaleCallback].
  */
 fun execute(
     @NonNull
-    order: AkuratecoSaleOrder,
+    order: AkuratecoOrder,
     @NonNull
-    card: AkuratecoCard,
+    options: AkuratecoRecurringOptions,
     @NonNull
-    payer: AkuratecoPayer,
+    payerEmail: String,
     @NonNull
-    termUrl3ds: String,
-    @Nullable
-    options: AkuratecoSaleOptions? = null,
+    cardNumber: String,
     @NonNull
     auth: Boolean,
     @NonNull
@@ -36,9 +35,31 @@ fun execute(
 )
 ```
 
-If your account supports 3D-Secure, transaction result will be sent to your Notification URL. 
- 
-2. The AkuratecoSaleCallback results:
+2. The RECURRING_SALE Adapter operation method based on the hash data:
+
+```kotlin
+/**
+ * @param hash special signature to validate your request to payment platform.
+ * @param auth indicates that transaction must be only authenticated, but not captured.
+ * @param callback the [AkuratecoSaleCallback].
+ */
+fun execute(
+    @NonNull
+    order: AkuratecoOrder,
+    @NonNull
+    options: AkuratecoRecurringOptions,
+    @NonNull
+    hash: String,
+    @NonNull
+    auth: Boolean,
+    @NonNull
+    callback: AkuratecoSaleCallback
+)
+```
+
+Response from Payment Platform is the same as by SALE command, except for the value of the difference parameter "action=RECURRING_SALE".
+
+3. The AkuratecoSaleCallback results:
 
 - AkuratecoSaleResult.Success - success result.
 - AkuratecoSaleResult.Decline - result with the decline reason.
