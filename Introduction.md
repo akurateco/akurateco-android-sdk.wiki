@@ -24,11 +24,20 @@ You should get the following information from the administrator to begin working
 | CLIENT_PASS | Password for Client authentication in Payment Platform (used for calculating hash parameter) |
 | PAYMENT_URL | URL to request the Payment Platform | 
 
-What to do with this information? Follow the [setup guide]().
+What to do with this information? Follow the [setup guide](https://github.com/akurateco/akurateco-android-sdk/wiki/Setup).
 
 ### 2. Brief description of the interaction with Payment Platform 
 
-SDK supports the following actions:
+1. For the transaction, you must send the server to server HTTPS POST request with fields listed below to Payment Platform URL (PAYMENT_URL). In response Payment Platform will return the JSON (http://json.org/) encoded string. 
+ 
+2. If your account supports 3D-Secure and credit card supports 3D-Secure, then Payment Platform will return the link to the 3D-Secure Access Control Server to perform 3D-Secure verification. In this case, you need to redirect the cardholder at this link. If there are also some parameters except the link in the result, you will need to redirect the cardholder at this link together with the parameters using the method of data transmitting indicated in the same result. 
+ 
+3. In the case of 3D-Secure after verification on the side of the 3D-Secure server, the owner of a credit card will come back to your site using the link you specify in the sale request, and Payment Platform will return the result of transaction processing to the Notification URL action. 
+ 
+### 3. List of possible actions in Payment Platform
+
+When you make request to Payment Platform, you need to specify action, that needs to be done. Possible actions are: 
+
 | Action | Description |
 |-|-|
 | SALE | Creates SALE or AUTH transaction |
@@ -38,4 +47,29 @@ SDK supports the following actions:
 | GET_TRANS_DETAILS | Gets details of the order from Payment platform |
 | RECURRING_SALE | Creates SALE or AUTH transaction using previously used cardholder data |
  
-SDK supports the following transaction results and statuses:
+### 4. List of possible transaction results and statuses
+
+Result – value that system returns on request. Possible results are: 
+
+| Result | Description |
+|-|-|
+| SUCCESS | Action was successfully completed in Payment Platform |
+| DECLINED | Result of unsuccessful action in Payment Platform |
+| REDIRECT | Additional action required from requester (Redirect to 3ds) |
+| ACCEPTED | Action was accepted by Payment Platform, but will be completed later |
+| ERROR | Request has errors and was not validated by Payment Platform |
+
+Status – actual status of transaction in Payment Platform. Possible statuses are: 
+
+| Status | Description |
+|-|-|
+| 3DS | The transaction awaits 3D-Secure validation |
+| REDIRECT | The transaction is redirected |
+| PENDING | The transaction awaits CAPTURE |
+| SETTLED | Successful transaction |
+| REVERSAL | Transaction for which reversal was made |
+| REFUND | Transaction for which refund was made |
+| CHARGEBACK | Transaction for which chargeback was made |
+| DECLINED | Not successful transaction |
+
+#### [Go to Setup](https://github.com/akurateco/akurateco-android-sdk/wiki/Setup)
