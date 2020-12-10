@@ -56,8 +56,10 @@ fun execute(
 )
 ```
  
-3. The AkuratecoCreditvoidCallback results:
+3. The `AkuratecoCreditvoidCallback` results:
 
-- AkuratecoCreditvoidResult.Success - success result.
+| Result | Description |
+|-|-|
+| `AkuratecoCreditvoidResult.Success` | success result. |
 
 #### [Go to GET_TRANS_STATUS](https://github.com/akurateco/akurateco-android-sdk/wiki/GET_TRANS_STATUS)
