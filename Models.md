@@ -6,17 +6,17 @@ This page describes the Akurateco Android SDK Models.
 
 | Method | Description |
 |-|-|
-| `onResult` | The custom success result callback. |
-| `onError` | The custom error result callback. |
-| `onFailure` | The unhandled exception callback. |
-| `onResponse` | The custom success response callback: result or error. |
+| onResult | The custom success result callback. |
+| onError | The custom error result callback. |
+| onFailure | The unhandled exception callback. |
+| onResponse | The custom success response callback: result or error. |
 
 ### 2. `AkuratecoResponse`
 
 | Type | Description |
 |-|-|
-| `Result` | The result response model. |
-| `Error` | The error response model. |
+| Result | The result response model. |
+| Error | The error response model. |
 
 ### 3. `AkuratecoResult`
 
@@ -32,10 +32,10 @@ The payment error data model. [Read more about errors](https://github.com/akurat
 
 | Field | Description |
 |-|-|
-| `number` | The credit card number. |
-| `expireMonth` | The month of expiry of the credit card. Month in form XX. |
-| `expireYear` | The year of the expiry of the credit card. Year in the form XXXX. |
-| `cvv` | The CVV/CVC2 credit card verification code. 3-4 symbols. |
+| number | The credit card number. |
+| expireMonth | The month of expiry of the credit card. Month in form XX. |
+| expireYear | The year of the expiry of the credit card. Year in the form XXXX. |
+| cvv | The CVV/CVC2 credit card verification code. 3-4 symbols. |
 
 Before the request, a card will be automatically validated and formatted.
 
