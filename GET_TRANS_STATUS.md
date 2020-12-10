@@ -47,8 +47,10 @@ fun execute(
 )
 ```
  
-3. The AkuratecoGetTransactionStatusCallback results:
+3. The `AkuratecoGetTransactionStatusCallback` results:
 
-- AkuratecoGetTransactionStatusResult.Success - success result.
+| Result | Description |
+|-|-|
+| `AkuratecoGetTransactionStatusResult.Success` | success result. |
 
 #### [Go to GET_TRANS_DETAILS](https://github.com/akurateco/akurateco-android-sdk/wiki/GET_TRANS_DETAILS)
