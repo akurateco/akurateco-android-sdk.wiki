@@ -1,4 +1,4 @@
-![](/media/footer.jpg)
+![](https://github.com/akurateco/akurateco-android-sdk/blob/main/media/footer.jpg)
 
 Website: https://akurateco.com  
 Phone: [+31-638-7642-70](tel:31638764270)  
