@@ -6,7 +6,7 @@ CAPTURE request is used to submit previously authorized transaction (created by 
 
 Hold funds will be transferred to Merchants account. 
 
-![](/media/capture.gif)
+![](https://github.com/akurateco/akurateco-android-sdk/blob/main/media/capture.gif)
 
 ## CAPTURE
 
