@@ -4,7 +4,7 @@ This page describes the Akurateco Android SDK GET_TRANS_STATUS Adapter.
 
 Gets order status from Payment Platform.
 
-![](/media/get-trans-status.gif)
+![](https://github.com/akurateco/akurateco-android-sdk/blob/main/media/get-trans-status.gif)
 
 ## GET_TRANS_STATUS
 
