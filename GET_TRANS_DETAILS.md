@@ -4,7 +4,7 @@ This page describes the Akurateco Android SDK GET_TRANS_DETAILS Adapter.
 
 Gets all history of transactions by the order.
 
-![](/media/get-trans-details.gif)
+![](https://github.com/akurateco/akurateco-android-sdk/blob/main/media/get-trans-details.gif)
 
 ## GET_TRANS_DETAILS
 
