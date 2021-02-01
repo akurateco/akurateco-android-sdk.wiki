@@ -8,7 +8,7 @@ CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
 - REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.  
   
 
-![](/media/creditvoid.gif)
+![](https://github.com/akurateco/akurateco-android-sdk/blob/main/media/creditvoid.gif)
 
 ## CREDITVOID 
 
