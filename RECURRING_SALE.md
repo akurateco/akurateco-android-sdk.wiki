@@ -6,7 +6,7 @@ Recurring payments are commonly used to create new transactions based on already
  
 RECURRING_SALE request has same logic as SALE request, the only difference is that you need to provide primary transaction id, and this request will create a secondary transaction with previously used cardholder data from primary transaction. 
 
-![](/media/recurring-sale.gif)
+![](https://github.com/akurateco/akurateco-android-sdk/blob/main/media/recurring-sale.gif)
 
 ## RECURRING_SALE
 
